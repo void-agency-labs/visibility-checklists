@@ -1,6 +1,6 @@
-# Gold Spike AI visibility checklists
+# Search visibility checklists from Gold Spike
 
-Use these [Gold Spike AI](https://goldspike.us/) checklists to review a service page, a local listing or the facts an AI assistant can find.
+Use these [Gold Spike](https://goldspike.us/) checklists to review a service page, a local listing or the facts an AI assistant can find.
 
 Start with one page that brings in calls. Check the phone number, follow the booking link and save the result. The [technical SEO audit](https://goldspike.us/tools/technical-seo-audit-checklist) lets you record 35 checks and download a CSV.
 
