@@ -16,7 +16,7 @@ Use this for service businesses that need stronger Google Search and Maps visibi
 - Location and service information is visible in HTML.
 - Contact paths are obvious on desktop and mobile.
 - Page titles and meta descriptions describe real services and markets.
-- LocalBusiness or ProfessionalService schema matches visible page content.
+- Organization details match the public page. For a physical location, use the most specific applicable LocalBusiness type and verify its address.
 
 ## Proof
 

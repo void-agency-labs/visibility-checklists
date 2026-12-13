@@ -1,8 +1,8 @@
-# VOID Visibility Checklists
+# Gold Spike AI visibility checklists
 
-Practical checklists for SEO, local visibility, AEO/GEO readiness, schema, and retrieval-friendly documentation.
+Use these [Gold Spike AI](https://goldspike.us/) checklists to review a service page, a local listing or the facts an AI assistant can find.
 
-These are working checklists, not guarantees. They help teams inspect whether the important parts of a business are discoverable, understandable, and supported by evidence.
+Start with one page that brings in calls. Check the phone number, follow the booking link and save the result. The [technical SEO audit](https://goldspike.us/tools/technical-seo-audit-checklist) lets you record 35 checks and download a CSV.
 
 ## Checklists
 
